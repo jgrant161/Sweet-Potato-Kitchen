@@ -1,6 +1,6 @@
 # Harrison's Sweet Potato Kitchen 🍠
 
-Four gentle, Toca-style games in one little site. The title screen is the hub: the big play button opens the kitchen, and the tiles underneath open the train, the monster band and the goldfish snacks.
+Five gentle, Toca-style games in one little site. The title screen is the hub: the big play button opens the kitchen, and the tiles underneath open the train, the monster band, the goldfish snacks and the hair salon.
 
 A gentle, Toca-Kitchen-style cooking playground about one very important ingredient: **sweet potatoes**.
 
@@ -57,6 +57,18 @@ Eight bags of fish-shaped crackers: Cheddar, Pretzel, Pizza, Colors, Parmesan, X
 
 Same four friends as the kitchen: Harrison, Pip, Momo and Tater.
 
+## Harrison's Hair Salon ✂️ (`/salon/`)
+
+Six customers: Harrison, Pip, Rosa, Gus (with a big white beard), Momo the monster and Tater the sweet potato. Pick one from the faces at the top. Each keeps their look while you visit the others.
+
+Five stations along the bottom:
+
+- **Hair**: scissors cut wherever you swipe, clippers shave, the green bottle grows hair (and beards) while you hold it, the comb straightens, the curler curls, gel makes it stand up, and the brush dyes it in 12 colours or rainbow.
+- **Face**: lipstick (tap the mouth to colour the lips), blush, eyeshadow (tap an eye), face paint, stickers, and a sponge to wipe it off.
+- **Style**: hats, glasses, hair clips, earrings, and shirt colours with stripes or dots.
+- **Wash**: shampoo bubbles, shower, towel, hair dryer (blows the hair around), and a fresh-start button that resets the customer.
+- **Photo**: pick a backdrop and tap the camera. Photos stay in a little gallery on that device; tap one to see it big.
+
 ## Running it locally
 
 ```bash
@@ -88,6 +100,7 @@ public/
   train/index.html    the train game (self-contained)
   music/index.html    the monster band (self-contained)
   fish/index.html     the goldfish snacks (self-contained)
+  salon/index.html    the hair salon (self-contained)
   index.html          kitchen page structure and the title screen / hub
   style.css           layout, colors, animations
   game.js             game logic, characters, food art (inline SVG), synthesized sounds
