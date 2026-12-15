@@ -1,6 +1,6 @@
 # Harrison's Sweet Potato Kitchen 🍠
 
-Five gentle, Toca-style games in one little site. The title screen is the hub: the big play button opens the kitchen, and the tiles underneath open the train, the monster band, the goldfish snacks and the hair salon.
+Six gentle, Toca-style games in one little site. The title screen is the hub: the big play button opens the kitchen, and the tiles underneath open the train, the monster band, the goldfish snacks, the hair salon and the string twirl.
 
 A gentle, Toca-Kitchen-style cooking playground about one very important ingredient: **sweet potatoes**.
 
@@ -69,6 +69,16 @@ Five stations along the bottom:
 - **Wash**: shampoo bubbles, shower, towel, hair dryer (blows the hair around), and a fresh-start button that resets the customer.
 - **Photo**: pick a backdrop and tap the camera. Photos stay in a little gallery on that device; tap one to see it big.
 
+## Harrison's String Twirl 🧵 (`/string/`)
+
+Inspired by the way Harrison holds a cord up high, lets it dangle into his lap and runs it through his other hand.
+
+- **Drag anywhere** to move the character's raised hand. The string swings, loops and piles up in their lap with real rope physics, and gently swishes and chimes the faster it goes.
+- **Grab the string itself** with a second finger (or after letting go of the hand) and the other hand takes hold of it there, so you can pull it tight between two hands or run it through.
+- **Seven strings**: a black braided cord like Harrison's, rainbow yarn with a tassel, a shoelace, a twisting ribbon, a bead string, a glow string (the room goes dark so it shines), and licorice.
+- **Twirl button** (bottom left) spins the hand in circles by itself; hold a finger down while it is on and it twirls around your finger. **Sparkle button** (bottom right) adds a rainbow trail to the end of the string.
+- The same six friends as the salon. They watch the string and grin and giggle when it really gets going.
+
 ## Running it locally
 
 ```bash
@@ -101,6 +111,7 @@ public/
   music/index.html    the monster band (self-contained)
   fish/index.html     the goldfish snacks (self-contained)
   salon/index.html    the hair salon (self-contained)
+  string/index.html   the string twirl (self-contained)
   index.html          kitchen page structure and the title screen / hub
   style.css           layout, colors, animations
   game.js             game logic, characters, food art (inline SVG), synthesized sounds
